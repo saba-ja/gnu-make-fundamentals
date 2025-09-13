@@ -1,0 +1,61 @@
+# -----------------------------
+# Visual Studio Code settings
+# -----------------------------
+.vscode/
+*.code-workspace
+
+# -----------------------------
+# C/C++ build artifacts
+# -----------------------------
+
+# Object files
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects / dynamic libraries
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+
+# Other intermediate files
+*.idb
+*.pdb
+
+# Make-specific generated files
+*.depend
+*.d
+*.mod
+*.cmd
+
+# Any generic build directories
+build/
+Build/
+bin/
+obj/
+out/
+
+# Automatically generated tags
+tags
